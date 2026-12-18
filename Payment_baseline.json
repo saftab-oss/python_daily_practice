@@ -1,0 +1,12 @@
+{
+  "cpu": 0.5,
+  "enabled": true,
+  "last_error": null,
+  "port": 8080,
+  "replicas": 2,
+  "service": "payments",
+  "tags": [
+    "api",
+    "internal"
+  ]
+}

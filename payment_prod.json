@@ -1,0 +1,14 @@
+{
+  "cpu": 0.5,
+  "enabled": false,
+  "last_error": "timeout",
+  "port": 443,
+  "region": "us-east-1",
+  "replicas": 2,
+  "service": "payments",
+  "tags": [
+    "api",
+    "internal",
+    "prod"
+  ]
+}
