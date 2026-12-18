@@ -1,0 +1,7 @@
+
+2026-07-24 INFO  starting up
+2026-07-24 ERROR disk full
+2026-07-24 INFO  request handled
+2026-07-24 ERROR timeout talking to db
+2026-07-24 WARN  retrying
+2026-07-24 ERROR connection refused

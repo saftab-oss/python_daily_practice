@@ -1,0 +1,21 @@
+[
+  {
+    "name": "web-01",
+    "port": "80"
+  },
+  {
+    "name": "db-01",
+    "port": "abc"
+  },
+  {
+    "name": "cache-01"
+  },
+  {
+    "name": "admin-01",
+    "port": "70000"
+  },
+  {
+    "name": "api-01",
+    "port": "8080"
+  }
+]

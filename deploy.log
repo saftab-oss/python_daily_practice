@@ -1,0 +1,5 @@
+INFO started web-01
+INFO installed nginx
+WARN disk at 85 percent
+ERROR failed to reach db-01
+INFO installed python3
