@@ -1,0 +1,3 @@
+host,note
+web1,"high load,investigating"
+db1,"backup failed, retrying"

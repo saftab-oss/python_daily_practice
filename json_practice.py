@@ -17,7 +17,9 @@ with open(baseline_file, "r") as f:  #opening the json file now from baseline_fi
     config = json.load(f)
     print(config["service"], config["tags"])
 
+# this is dict 
 
+#Here is the real rule that separates them: a list only accepts numbers inside [] (tags[0]). Putting a word inside [] (config["port"]) ONLY works on a dict. If config were a list, config["port"] = 443 would crash immediately with a TypeError.
 config["port"] = 443
 config["enabled"] = False
 config["last_error"] = "timeout"
@@ -29,6 +31,8 @@ with open(updated_file, "w") as f:
     json.dump(config, f, indent=2, sort_keys=True)
 
     
+
+
 
 
 
