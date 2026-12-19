@@ -1,3 +1,5 @@
 host,cpu,mem
-web1,85,60
-db1,91,88
+web1,85,40
+web2,30,55
+db1,92,70
+cache1,15,20
