@@ -64,5 +64,16 @@ PYTHON CSV MODULE — QUICK CHEAT SHEET
 
 7. REAL-WORLD FILTER PATTERN
    Read (DictReader) -> Filter/Convert (int) -> Append to list -> Write (DictWriter + writerows)
+   Reading (csv.reader vs csv.DictReader): They both read one row at a time. The only difference is the shape they hand you each row in:
+
+csv.reader(f) hands you a list → ["web1", "85"] (you use row[0])
+
+csv.DictReader(f) hands you a dict → {"host": "web1", "cpu": "85"} (you use row["host"])
+
+Writing (writerow vs writerows): Those are just how many rows you write at once, and both csv.writer and csv.DictWriter have them:
+
+writerow(row) → writes 1 row at a time.
+
+writerows(rows) → writes a list of rows all at once.
 ============================================================
 """
