@@ -15,10 +15,7 @@ for svc in data["services"]:
 
  summary[svc["name"]] = svc["replicas"]  #print svc[key][name] and then key[replica]
 
-print(summary)
-
 
 with open("replicas.yaml", "w") as f:
    yaml.safe_dump(summary,f,sort_keys=False)
 
-   
